@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.pyc
+*.session
+*.session-journal
+venv/
+.venv/
+.idea/
+replied_today.json
